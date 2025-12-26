@@ -1,0 +1,154 @@
+/* Theme: Dimensional Layering */
+/* Depth, overlapping, z-index, layers, 3D, shadows, elevation, floating, cards, spatial hierarchy */
+
+[data-theme="dimensional"][data-mode="light"] {
+  --bg-primary: #f4f4f5;
+  --bg-secondary: #ffffff;
+  --text-primary: #18181b;
+  --text-muted: #71717a;
+  --accent: #6366f1;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.1), 0 8px 10px rgba(0, 0, 0, 0.04);
+}
+
+[data-theme="dimensional"][data-mode="dark"] {
+  --bg-primary: #09090b;
+  --bg-secondary: #18181b;
+  --text-primary: #fafafa;
+  --text-muted: #a1a1aa;
+  --accent: #818cf8;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.4), 0 2px 4px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.5), 0 4px 6px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.6), 0 8px 10px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dimensional"] body {
+  background: var(--bg-primary);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  perspective: 1000px;
+}
+
+[data-theme="dimensional"] h1 {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="dimensional"] .container {
+  border-radius: 24px;
+  background: var(--bg-secondary);
+  border: none;
+  box-shadow: var(--shadow-xl);
+  transform: translateZ(0);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dimensional"] .container:hover {
+  transform: translateY(-4px) translateZ(10px);
+  box-shadow:
+    0 25px 35px rgba(0, 0, 0, 0.15),
+    0 10px 15px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="dimensional"] .title-area {
+  border-radius: 18px;
+  background: var(--accent);
+  border: none;
+  box-shadow: var(--shadow-lg);
+  transform: translateZ(20px);
+  transition: all 0.3s ease;
+}
+
+[data-theme="dimensional"] .title-area:hover {
+  transform: translateZ(30px) scale(1.02);
+}
+
+[data-theme="dimensional"] .title-area h1 {
+  color: #ffffff;
+}
+
+[data-theme="dimensional"] .card {
+  border-radius: 18px;
+  background: var(--bg-secondary);
+  border: 1px solid rgba(99, 102, 241, 0.1);
+  box-shadow: var(--shadow-md);
+  transform: translateZ(10px);
+  transition: all 0.3s ease;
+}
+
+[data-theme="dimensional"] .card:hover {
+  transform: translateZ(20px);
+  box-shadow: var(--shadow-lg);
+}
+
+[data-theme="dimensional"] .logo-link {
+  border-radius: 16px;
+  background: var(--bg-secondary);
+  border: none;
+  box-shadow: var(--shadow-md);
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateZ(5px);
+}
+
+[data-theme="dimensional"] .logo-link:hover {
+  transform: translateZ(25px) scale(1.08);
+  box-shadow: var(--shadow-xl);
+}
+
+[data-theme="dimensional"] .logo-link:nth-child(2) {
+  transform: translateZ(15px);
+}
+
+[data-theme="dimensional"] .logo-link:nth-child(2):hover {
+  transform: translateZ(35px) scale(1.08);
+}
+
+[data-theme="dimensional"] .logo {
+  transition: all 0.3s ease;
+}
+
+[data-theme="dimensional"] .logo:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 4px 8px rgba(99, 102, 241, 0.3));
+}
+
+[data-theme="dimensional"] button {
+  border-radius: 14px;
+  border: none;
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 500;
+  padding: 0.8em 1.6em;
+  box-shadow: var(--shadow-md);
+  transform: translateZ(5px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dimensional"] button:hover {
+  transform: translateY(-3px) translateZ(15px);
+  box-shadow:
+    var(--shadow-lg),
+    0 0 20px rgba(99, 102, 241, 0.3);
+}
+
+[data-theme="dimensional"] button:active {
+  transform: translateY(0) translateZ(5px);
+  box-shadow: var(--shadow-sm);
+}
+
+[data-theme="dimensional"] a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+[data-theme="dimensional"] a:hover {
+  text-shadow: 0 2px 8px rgba(99, 102, 241, 0.4);
+}
+
+[data-theme="dimensional"] .read-the-docs {
+  color: var(--text-muted);
+}

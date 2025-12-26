@@ -1,0 +1,22 @@
+CAPSULE[default]{1766720415}:
+
+GIT{branch,head,dirty_count,ahead,behind}:
+ main,2411b9a,1,0,0
+
+FILES{path,action,timestamp}:
+
+TASK{status,content}:
+
+TOOLS{name,description,type}:
+ dependency-scanner,Rebuild dependency graph for current project (analyzes impor,bash
+ find-circular,Find circular dependency cycles in the codebase,bash
+ find-dead-code,Find potentially unused files (not imported by anyone),bash
+ impact-analysis,Analyze the impact of modifying a file - shows how many file,bash
+ memory-graph,Obsidian-inspired memory graph for persistent cross-session ,python
+ progressive-reader,Semantic chunking reader for large files using tree-sitter A,shell
+ query-deps,Query dependencies for a specific file - shows what it impor,bash
+ token-counter,Count tokens using Claude's actual tokenizer from Hugging Fa,python
+
+META{messages,duration_seconds,updated_at}:
+ 1,15,1766720415
+

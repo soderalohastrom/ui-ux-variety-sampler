@@ -1,0 +1,132 @@
+/* Theme: Brutalism */
+/* Raw, unpolished, stark, high contrast, plain text, visible borders, asymmetric, anti-design */
+
+[data-theme="brutalism"][data-mode="light"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffffff;
+  --text-primary: #000000;
+  --text-muted: #000000;
+  --accent: #ff0000;
+  --accent-blue: #0000ff;
+  --border-color: #000000;
+}
+
+[data-theme="brutalism"][data-mode="dark"] {
+  --bg-primary: #000000;
+  --bg-secondary: #000000;
+  --text-primary: #ffffff;
+  --text-muted: #ffffff;
+  --accent: #ff0000;
+  --accent-blue: #00ffff;
+  --border-color: #ffffff;
+}
+
+[data-theme="brutalism"] body {
+  background: var(--bg-primary);
+  font-family: "Courier New", Courier, monospace;
+}
+
+[data-theme="brutalism"] h1 {
+  color: var(--text-primary);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 2rem;
+  border-bottom: 4px solid var(--accent);
+  display: inline-block;
+  padding-bottom: 0.5rem;
+}
+
+[data-theme="brutalism"] .container {
+  border-radius: 0;
+  background: var(--bg-secondary);
+  border: 4px solid var(--border-color);
+  box-shadow: none;
+}
+
+[data-theme="brutalism"] .title-area {
+  border-radius: 0;
+  background: transparent;
+  border: none;
+  border-bottom: 2px dashed var(--border-color);
+}
+
+[data-theme="brutalism"] .card {
+  border-radius: 0;
+  background: transparent;
+  border: 2px solid var(--border-color);
+  box-shadow: none;
+}
+
+[data-theme="brutalism"] .logo-link {
+  border-radius: 0;
+  background: transparent;
+  border: 2px solid var(--border-color);
+  padding: 0.25rem;
+}
+
+[data-theme="brutalism"] .logo-link:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+[data-theme="brutalism"] .logo {
+  filter: grayscale(100%);
+}
+
+[data-theme="brutalism"] .logo:hover {
+  filter: grayscale(0%);
+  transform: none;
+}
+
+[data-theme="brutalism"] button {
+  border-radius: 0;
+  border: 2px solid var(--border-color);
+  background: transparent;
+  color: var(--text-primary);
+  font-family: "Courier New", Courier, monospace;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  box-shadow: none;
+  transition: none;
+}
+
+[data-theme="brutalism"] button:hover {
+  background: var(--text-primary);
+  color: var(--bg-primary);
+  transform: none;
+}
+
+[data-theme="brutalism"] button:active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+[data-theme="brutalism"] a {
+  color: var(--accent-blue);
+  text-decoration: underline;
+  font-weight: 400;
+}
+
+[data-theme="brutalism"] a:hover {
+  color: var(--accent);
+}
+
+[data-theme="brutalism"] .read-the-docs {
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.75rem;
+}
+
+/* No animations in brutalism */
+[data-theme="brutalism"] * {
+  transition: none !important;
+  animation: none !important;
+}
+
+[data-theme="brutalism"] .logo {
+  animation: none !important;
+}

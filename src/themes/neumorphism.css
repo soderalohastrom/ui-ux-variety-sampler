@@ -1,0 +1,120 @@
+/* Theme: Neumorphism */
+/* Soft UI, embossed, convex/concave, light source, subtle depth */
+
+[data-theme="neumorphism"][data-mode="light"] {
+  --bg-primary: #e0e5ec;
+  --bg-secondary: #e0e5ec;
+  --text-primary: #4a5568;
+  --text-muted: #718096;
+  --accent: #6366f1;
+  --accent-light: #818cf8;
+  --shadow-dark: #a3b1c6;
+  --shadow-light: #ffffff;
+}
+
+[data-theme="neumorphism"][data-mode="dark"] {
+  --bg-primary: #2d3748;
+  --bg-secondary: #2d3748;
+  --text-primary: #e2e8f0;
+  --text-muted: #a0aec0;
+  --accent: #818cf8;
+  --accent-light: #a5b4fc;
+  --shadow-dark: #1a202c;
+  --shadow-light: #4a5568;
+}
+
+[data-theme="neumorphism"] body {
+  background: var(--bg-primary);
+}
+
+[data-theme="neumorphism"] h1 {
+  color: var(--text-primary);
+  text-shadow: 1px 1px 2px var(--shadow-light),
+               -1px -1px 2px var(--shadow-dark);
+}
+
+[data-theme="neumorphism"] .container {
+  border-radius: 30px;
+  background: var(--bg-primary);
+  box-shadow:
+    12px 12px 24px var(--shadow-dark),
+    -12px -12px 24px var(--shadow-light);
+}
+
+[data-theme="neumorphism"] .title-area {
+  border-radius: 20px;
+  box-shadow:
+    inset 6px 6px 12px var(--shadow-dark),
+    inset -6px -6px 12px var(--shadow-light);
+}
+
+[data-theme="neumorphism"] .card {
+  border-radius: 20px;
+  background: var(--bg-primary);
+  box-shadow:
+    8px 8px 16px var(--shadow-dark),
+    -8px -8px 16px var(--shadow-light);
+}
+
+[data-theme="neumorphism"] .logo-link {
+  border-radius: 50%;
+  background: var(--bg-primary);
+  box-shadow:
+    6px 6px 12px var(--shadow-dark),
+    -6px -6px 12px var(--shadow-light);
+}
+
+[data-theme="neumorphism"] .logo-link:hover {
+  box-shadow:
+    8px 8px 16px var(--shadow-dark),
+    -8px -8px 16px var(--shadow-light);
+}
+
+[data-theme="neumorphism"] .logo-link:active {
+  box-shadow:
+    inset 4px 4px 8px var(--shadow-dark),
+    inset -4px -4px 8px var(--shadow-light);
+}
+
+[data-theme="neumorphism"] button {
+  border-radius: 12px;
+  border: none;
+  background: var(--bg-primary);
+  color: var(--accent);
+  box-shadow:
+    6px 6px 12px var(--shadow-dark),
+    -6px -6px 12px var(--shadow-light);
+}
+
+[data-theme="neumorphism"] button:hover {
+  color: var(--accent-light);
+  box-shadow:
+    8px 8px 16px var(--shadow-dark),
+    -8px -8px 16px var(--shadow-light);
+}
+
+[data-theme="neumorphism"] button:active {
+  box-shadow:
+    inset 4px 4px 8px var(--shadow-dark),
+    inset -4px -4px 8px var(--shadow-light);
+}
+
+[data-theme="neumorphism"] .logo {
+  filter: grayscale(20%);
+}
+
+[data-theme="neumorphism"] .logo:hover {
+  filter: grayscale(0%) drop-shadow(0 0 1.5em var(--accent));
+}
+
+[data-theme="neumorphism"] a {
+  color: var(--accent);
+}
+
+[data-theme="neumorphism"] a:hover {
+  color: var(--accent-light);
+}
+
+[data-theme="neumorphism"] .read-the-docs {
+  color: var(--text-muted);
+}

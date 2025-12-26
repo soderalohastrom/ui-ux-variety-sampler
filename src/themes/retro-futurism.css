@@ -1,0 +1,151 @@
+/* Theme: Retro-Futurism */
+/* Vintage sci-fi, 80s aesthetic, neon glow, geometric patterns, CRT scanlines, synthwave */
+
+[data-theme="retro-futurism"] {
+  --bg-primary: #1a1a2e;
+  --bg-secondary: #16213e;
+  --text-primary: #ffffff;
+  --text-muted: #c0c0c0;
+  --accent-pink: #ff006e;
+  --accent-cyan: #00ffff;
+  --accent-gold: #ffd700;
+  --accent-purple: #5d34d0;
+}
+
+[data-theme="retro-futurism"] body {
+  background:
+    linear-gradient(180deg, #1a1a2e 0%, #0f0f1a 100%);
+  font-family: 'Orbitron', 'Audiowide', sans-serif;
+}
+
+/* Grid floor effect */
+[data-theme="retro-futurism"] body::after {
+  content: '';
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40vh;
+  background:
+    linear-gradient(transparent 0%, rgba(255, 0, 110, 0.1) 100%),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 50px,
+      rgba(0, 255, 255, 0.1) 50px,
+      rgba(0, 255, 255, 0.1) 51px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 50px,
+      rgba(0, 255, 255, 0.1) 50px,
+      rgba(0, 255, 255, 0.1) 51px
+    );
+  transform: perspective(500px) rotateX(60deg);
+  transform-origin: bottom;
+  pointer-events: none;
+  z-index: -1;
+}
+
+[data-theme="retro-futurism"] h1 {
+  color: var(--accent-cyan);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-shadow:
+    0 0 10px var(--accent-cyan),
+    0 0 30px var(--accent-cyan),
+    4px 4px 0 var(--accent-pink);
+}
+
+[data-theme="retro-futurism"] .container {
+  border-radius: 0;
+  background: linear-gradient(180deg, rgba(22, 33, 62, 0.9), rgba(26, 26, 46, 0.95));
+  border: 2px solid var(--accent-pink);
+  box-shadow:
+    0 0 20px var(--accent-pink),
+    inset 0 0 40px rgba(255, 0, 110, 0.1);
+  clip-path: polygon(
+    0 10px, 10px 0, calc(100% - 10px) 0, 100% 10px,
+    100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px)
+  );
+}
+
+[data-theme="retro-futurism"] .title-area {
+  border-radius: 0;
+  background: linear-gradient(90deg, rgba(255, 0, 110, 0.2), transparent, rgba(0, 255, 255, 0.2));
+  border: 1px solid var(--accent-cyan);
+  box-shadow: 0 0 10px var(--accent-cyan);
+}
+
+[data-theme="retro-futurism"] .card {
+  border-radius: 0;
+  background: rgba(93, 52, 208, 0.2);
+  border: 2px solid var(--accent-gold);
+  box-shadow:
+    0 0 15px var(--accent-gold),
+    inset 0 0 20px rgba(255, 215, 0, 0.1);
+}
+
+[data-theme="retro-futurism"] .logo-link {
+  border-radius: 0;
+  background: var(--bg-secondary);
+  border: 2px solid var(--accent-cyan);
+  box-shadow: 0 0 10px var(--accent-cyan);
+  clip-path: polygon(10% 0, 100% 0, 100% 90%, 90% 100%, 0 100%, 0 10%);
+}
+
+[data-theme="retro-futurism"] .logo-link:hover {
+  border-color: var(--accent-pink);
+  box-shadow: 0 0 20px var(--accent-pink);
+}
+
+[data-theme="retro-futurism"] .logo {
+  filter: brightness(1.2);
+}
+
+[data-theme="retro-futurism"] .logo:hover {
+  filter: brightness(1.5) drop-shadow(0 0 10px var(--accent-cyan));
+}
+
+[data-theme="retro-futurism"] button {
+  border-radius: 0;
+  border: 2px solid var(--accent-pink);
+  background: linear-gradient(180deg, rgba(255, 0, 110, 0.3), transparent);
+  color: var(--accent-pink);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  box-shadow: 0 0 15px var(--accent-pink);
+  text-shadow: 0 0 10px var(--accent-pink);
+}
+
+[data-theme="retro-futurism"] button:hover {
+  background: var(--accent-pink);
+  color: #ffffff;
+  box-shadow: 0 0 30px var(--accent-pink);
+}
+
+[data-theme="retro-futurism"] button:active {
+  background: var(--accent-cyan);
+  border-color: var(--accent-cyan);
+  color: var(--bg-primary);
+}
+
+[data-theme="retro-futurism"] a {
+  color: var(--accent-gold);
+  text-shadow: 0 0 5px var(--accent-gold);
+}
+
+[data-theme="retro-futurism"] a:hover {
+  color: var(--accent-cyan);
+  text-shadow: 0 0 15px var(--accent-cyan);
+}
+
+[data-theme="retro-futurism"] .read-the-docs {
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+}

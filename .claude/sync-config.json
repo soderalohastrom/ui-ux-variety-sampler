@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "syncOnStop": true,
+  "syncInterval": 300,
+  "remote": "origin",
+  "branch": "claude-sessions"
+}

@@ -1,0 +1,132 @@
+/* Theme: Cyberpunk */
+/* Neon, dark mode, terminal, HUD, sci-fi, glitch, dystopian, matrix */
+
+[data-theme="cyberpunk"] {
+  --bg-primary: #0d0d0d;
+  --bg-secondary: #1a1a2e;
+  --text-primary: #00ff00;
+  --text-muted: #00aa00;
+  --accent-green: #00ff00;
+  --accent-magenta: #ff00ff;
+  --accent-cyan: #00ffff;
+  --border-color: #00ff00;
+}
+
+[data-theme="cyberpunk"] body {
+  background: var(--bg-primary);
+  font-family: 'Courier New', monospace;
+}
+
+/* Scanline effect */
+[data-theme="cyberpunk"] body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.15),
+    rgba(0, 0, 0, 0.15) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
+
+[data-theme="cyberpunk"] h1 {
+  color: var(--accent-cyan);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  text-shadow:
+    0 0 10px var(--accent-cyan),
+    0 0 20px var(--accent-cyan),
+    0 0 40px var(--accent-cyan);
+}
+
+[data-theme="cyberpunk"] .container {
+  border-radius: 0;
+  background: rgba(26, 26, 46, 0.8);
+  border: 1px solid var(--accent-green);
+  box-shadow:
+    0 0 10px var(--accent-green),
+    inset 0 0 20px rgba(0, 255, 0, 0.05);
+}
+
+[data-theme="cyberpunk"] .title-area {
+  border-radius: 0;
+  background: transparent;
+  border: 1px solid var(--accent-cyan);
+  box-shadow: 0 0 10px var(--accent-cyan);
+}
+
+[data-theme="cyberpunk"] .card {
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid var(--accent-magenta);
+  box-shadow: 0 0 15px var(--accent-magenta);
+}
+
+[data-theme="cyberpunk"] .logo-link {
+  border-radius: 0;
+  background: var(--bg-primary);
+  border: 1px solid var(--accent-green);
+  box-shadow: 0 0 8px var(--accent-green);
+}
+
+[data-theme="cyberpunk"] .logo-link:hover {
+  box-shadow: 0 0 20px var(--accent-cyan);
+  border-color: var(--accent-cyan);
+}
+
+[data-theme="cyberpunk"] .logo {
+  filter: hue-rotate(80deg) saturate(2);
+}
+
+[data-theme="cyberpunk"] .logo:hover {
+  filter: hue-rotate(280deg) saturate(3) drop-shadow(0 0 10px var(--accent-magenta));
+}
+
+[data-theme="cyberpunk"] button {
+  border-radius: 0;
+  border: 2px solid var(--accent-green);
+  background: transparent;
+  color: var(--accent-green);
+  font-family: 'Courier New', monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  box-shadow: 0 0 10px var(--accent-green);
+  text-shadow: 0 0 5px var(--accent-green);
+}
+
+[data-theme="cyberpunk"] button:hover {
+  background: var(--accent-green);
+  color: var(--bg-primary);
+  box-shadow: 0 0 30px var(--accent-green);
+}
+
+[data-theme="cyberpunk"] button:active {
+  background: var(--accent-magenta);
+  border-color: var(--accent-magenta);
+  box-shadow: 0 0 30px var(--accent-magenta);
+}
+
+[data-theme="cyberpunk"] a {
+  color: var(--accent-cyan);
+  text-shadow: 0 0 5px var(--accent-cyan);
+}
+
+[data-theme="cyberpunk"] a:hover {
+  color: var(--accent-magenta);
+  text-shadow: 0 0 10px var(--accent-magenta);
+}
+
+[data-theme="cyberpunk"] .read-the-docs {
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+}

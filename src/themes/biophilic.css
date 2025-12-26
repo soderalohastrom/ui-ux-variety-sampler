@@ -1,0 +1,144 @@
+/* Theme: Biophilic / Organic */
+/* Nature-inspired, cellular, fluid, breathing, wellness, earthy, natural textures */
+
+[data-theme="biophilic"][data-mode="light"] {
+  --bg-primary: #f5f5dc;
+  --bg-secondary: #ffffff;
+  --text-primary: #2d4a2d;
+  --text-muted: #6b7c6b;
+  --accent-forest: #228B22;
+  --accent-earth: #8B4513;
+  --accent-sky: #87CEEB;
+  --accent-coral: #FF7F50;
+  --leaf-shadow: rgba(34, 139, 34, 0.2);
+}
+
+[data-theme="biophilic"][data-mode="dark"] {
+  --bg-primary: #1a2e1a;
+  --bg-secondary: #2d4a2d;
+  --text-primary: #d4e5d4;
+  --text-muted: #8fb08f;
+  --accent-forest: #32CD32;
+  --accent-earth: #cd853f;
+  --accent-sky: #87CEEB;
+  --accent-coral: #FF7F50;
+  --leaf-shadow: rgba(50, 205, 50, 0.2);
+}
+
+[data-theme="biophilic"] body {
+  background: var(--bg-primary);
+  font-family: "Lora", Georgia, serif;
+}
+
+[data-theme="biophilic"] h1 {
+  color: var(--accent-forest);
+  font-weight: 600;
+  font-size: 2.2em;
+  letter-spacing: 0.02em;
+}
+
+[data-theme="biophilic"] .container {
+  border-radius: 40px 20px 40px 20px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--accent-forest);
+  box-shadow:
+    0 10px 40px var(--leaf-shadow),
+    0 2px 10px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+/* Leaf decoration */
+[data-theme="biophilic"] .container::before {
+  content: '🌿';
+  position: absolute;
+  top: -15px;
+  right: 30px;
+  font-size: 2rem;
+  opacity: 0.8;
+}
+
+[data-theme="biophilic"] .title-area {
+  border-radius: 30px 15px 30px 15px;
+  background: linear-gradient(135deg, var(--accent-forest), #3cb371);
+  border: none;
+}
+
+[data-theme="biophilic"] .title-area h1 {
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="biophilic"] .card {
+  border-radius: 25px 12px 25px 12px;
+  background: linear-gradient(to bottom, var(--bg-secondary), var(--bg-primary));
+  border: 1px solid rgba(34, 139, 34, 0.3);
+}
+
+[data-theme="biophilic"] .logo-link {
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-sky), #add8e6);
+  border: 2px solid var(--accent-forest);
+  padding: 0.6rem;
+  transition: all 0.4s ease;
+}
+
+[data-theme="biophilic"] .logo-link:nth-child(2) {
+  background: linear-gradient(135deg, var(--accent-earth), #a0522d);
+}
+
+[data-theme="biophilic"] .logo-link:hover {
+  transform: scale(1.08) rotate(5deg);
+  box-shadow: 0 8px 25px var(--leaf-shadow);
+}
+
+[data-theme="biophilic"] .logo {
+  filter: sepia(0.2) saturate(1.2);
+  transition: all 0.3s ease;
+}
+
+[data-theme="biophilic"] .logo:hover {
+  filter: sepia(0) saturate(1.5);
+  transform: scale(1.1);
+}
+
+[data-theme="biophilic"] button {
+  border-radius: 25px;
+  border: 2px solid var(--accent-forest);
+  background: var(--accent-forest);
+  color: #ffffff;
+  font-family: "Lora", serif;
+  font-weight: 600;
+  padding: 0.8em 1.6em;
+  box-shadow: 0 4px 15px var(--leaf-shadow);
+  transition: all 0.3s ease;
+}
+
+[data-theme="biophilic"] button:hover {
+  background: transparent;
+  color: var(--accent-forest);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px var(--leaf-shadow);
+}
+
+[data-theme="biophilic"] button:active {
+  transform: translateY(0);
+  background: var(--accent-coral);
+  border-color: var(--accent-coral);
+  color: #ffffff;
+}
+
+[data-theme="biophilic"] a {
+  color: var(--accent-earth);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--accent-earth);
+}
+
+[data-theme="biophilic"] a:hover {
+  color: var(--accent-forest);
+  border-bottom-color: var(--accent-forest);
+}
+
+[data-theme="biophilic"] .read-the-docs {
+  color: var(--text-muted);
+  font-style: italic;
+}

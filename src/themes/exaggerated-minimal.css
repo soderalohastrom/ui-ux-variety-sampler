@@ -1,0 +1,126 @@
+/* Theme: Exaggerated Minimalism */
+/* Bold minimalism, oversized typography, high contrast, negative space, loud minimal, statement design */
+
+[data-theme="exaggerated-minimal"][data-mode="light"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffffff;
+  --text-primary: #000000;
+  --text-muted: #666666;
+  --accent: #ff3366;
+}
+
+[data-theme="exaggerated-minimal"][data-mode="dark"] {
+  --bg-primary: #000000;
+  --bg-secondary: #000000;
+  --text-primary: #ffffff;
+  --text-muted: #999999;
+  --accent: #ff3366;
+}
+
+[data-theme="exaggerated-minimal"] body {
+  background: var(--bg-primary);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+[data-theme="exaggerated-minimal"] h1 {
+  color: var(--text-primary);
+  font-weight: 900;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  letter-spacing: -0.05em;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+[data-theme="exaggerated-minimal"] .container {
+  border-radius: 0;
+  background: var(--bg-secondary);
+  border: none;
+  box-shadow: none;
+}
+
+[data-theme="exaggerated-minimal"] .title-area {
+  border-radius: 0;
+  background: transparent;
+  border: none;
+  border-bottom: 8px solid var(--text-primary);
+  padding-bottom: 2rem;
+}
+
+[data-theme="exaggerated-minimal"] .card {
+  border-radius: 0;
+  background: transparent;
+  border: none;
+}
+
+[data-theme="exaggerated-minimal"] .logo-link {
+  border-radius: 0;
+  background: transparent;
+  border: 4px solid var(--text-primary);
+  padding: 1rem;
+  transition: all 0.2s ease;
+}
+
+[data-theme="exaggerated-minimal"] .logo-link:hover {
+  background: var(--text-primary);
+}
+
+[data-theme="exaggerated-minimal"] .logo {
+  filter: none;
+  transition: filter 0.2s ease;
+}
+
+[data-theme="exaggerated-minimal"] .logo-link:hover .logo {
+  filter: brightness(0) invert(1);
+}
+
+[data-theme="exaggerated-minimal"][data-mode="dark"] .logo-link:hover .logo {
+  filter: brightness(0);
+}
+
+[data-theme="exaggerated-minimal"] .logo:hover {
+  transform: none;
+}
+
+[data-theme="exaggerated-minimal"] button {
+  border-radius: 0;
+  border: 4px solid var(--text-primary);
+  background: transparent;
+  color: var(--text-primary);
+  font-weight: 900;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 1em 2em;
+  transition: all 0.15s ease;
+}
+
+[data-theme="exaggerated-minimal"] button:hover {
+  background: var(--text-primary);
+  color: var(--bg-primary);
+}
+
+[data-theme="exaggerated-minimal"] button:active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+[data-theme="exaggerated-minimal"] a {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-bottom: 3px solid var(--accent);
+}
+
+[data-theme="exaggerated-minimal"] a:hover {
+  color: var(--accent);
+}
+
+[data-theme="exaggerated-minimal"] .read-the-docs {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
