@@ -1,0 +1,145 @@
+/* Theme: 3D & Hyperrealism */
+/* Depth, realistic textures, 3D models, spatial navigation, tactile, skeuomorphic, rich detail, immersive */
+
+[data-theme="3d-hyperrealism"][data-mode="light"] {
+  --bg-primary: #e8e4e0;
+  --bg-secondary: #f5f3f0;
+  --text-primary: #2d2926;
+  --text-muted: #6b6560;
+  --accent-navy: #001F3F;
+  --accent-forest: #228B22;
+  --accent-burgundy: #800020;
+  --accent-gold: #FFD700;
+  --accent-silver: #C0C0C0;
+}
+
+[data-theme="3d-hyperrealism"][data-mode="dark"] {
+  --bg-primary: #1a1816;
+  --bg-secondary: #2d2926;
+  --text-primary: #f5f3f0;
+  --text-muted: #a09890;
+  --accent-navy: #0040a0;
+  --accent-forest: #32CD32;
+  --accent-burgundy: #c0003f;
+  --accent-gold: #FFD700;
+  --accent-silver: #C0C0C0;
+}
+
+[data-theme="3d-hyperrealism"] body {
+  background: linear-gradient(180deg, var(--bg-primary), color-mix(in srgb, var(--bg-primary) 90%, var(--accent-navy)));
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+}
+
+[data-theme="3d-hyperrealism"] h1 {
+  color: var(--text-primary);
+  font-weight: 700;
+  text-shadow:
+    1px 1px 0 var(--accent-gold),
+    2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 0.02em;
+}
+
+[data-theme="3d-hyperrealism"] .container {
+  border-radius: 20px;
+  background: linear-gradient(145deg, var(--bg-secondary), var(--bg-primary));
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:
+    12px 12px 24px rgba(0, 0, 0, 0.25),
+    -6px -6px 16px rgba(255, 255, 255, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+[data-theme="3d-hyperrealism"] .title-area {
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--accent-navy), var(--accent-burgundy));
+  border: 2px solid var(--accent-gold);
+  box-shadow:
+    inset 0 2px 4px rgba(255, 255, 255, 0.2),
+    0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="3d-hyperrealism"] .title-area h1 {
+  color: var(--accent-gold);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+[data-theme="3d-hyperrealism"] .card {
+  border-radius: 16px;
+  background: linear-gradient(145deg, var(--bg-secondary), var(--bg-primary));
+  border: 1px solid rgba(192, 192, 192, 0.4);
+  box-shadow:
+    6px 6px 16px rgba(0, 0, 0, 0.2),
+    -4px -4px 12px rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="3d-hyperrealism"] .logo-link {
+  border-radius: 12px;
+  background: linear-gradient(145deg, var(--accent-silver), #a8a8a8);
+  border: 2px solid var(--accent-gold);
+  box-shadow:
+    4px 4px 10px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+[data-theme="3d-hyperrealism"] .logo-link:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow:
+    6px 8px 16px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 0 20px var(--accent-gold);
+}
+
+[data-theme="3d-hyperrealism"] .logo {
+  filter: drop-shadow(2px 2px 3px rgba(0, 0, 0, 0.3));
+  transition: all 0.3s ease;
+}
+
+[data-theme="3d-hyperrealism"] .logo:hover {
+  transform: scale(1.1) rotateY(10deg);
+  filter: drop-shadow(4px 4px 6px rgba(0, 0, 0, 0.4));
+}
+
+[data-theme="3d-hyperrealism"] button {
+  border-radius: 12px;
+  border: 2px solid var(--accent-gold);
+  background: linear-gradient(145deg, var(--accent-forest), #1a6b1a);
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  box-shadow:
+    4px 4px 10px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+[data-theme="3d-hyperrealism"] button:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    6px 6px 16px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 0 15px var(--accent-gold);
+}
+
+[data-theme="3d-hyperrealism"] button:active {
+  transform: translateY(1px);
+  background: linear-gradient(145deg, #1a6b1a, var(--accent-forest));
+  box-shadow:
+    2px 2px 6px rgba(0, 0, 0, 0.3),
+    inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="3d-hyperrealism"] a {
+  color: var(--accent-navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+[data-theme="3d-hyperrealism"] a:hover {
+  color: var(--accent-gold);
+}
+
+[data-theme="3d-hyperrealism"] .read-the-docs {
+  color: var(--text-muted);
+  font-style: italic;
+}

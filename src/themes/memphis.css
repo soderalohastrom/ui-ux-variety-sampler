@@ -1,0 +1,169 @@
+/* Theme: Memphis Design */
+/* 80s, geometric, playful, postmodern, shapes, patterns, squiggles, triangles, neon, abstract, bold */
+
+[data-theme="memphis"][data-mode="light"] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #fef3e8;
+  --text-primary: #1a1a1a;
+  --text-muted: #666666;
+  --accent-pink: #FF71CE;
+  --accent-yellow: #FFCE5C;
+  --accent-teal: #86CCCA;
+  --accent-blue-purple: #6A7BB4;
+  --accent-red: #FF5757;
+}
+
+[data-theme="memphis"][data-mode="dark"] {
+  --bg-primary: #1a1a2e;
+  --bg-secondary: #2a2a4e;
+  --text-primary: #ffffff;
+  --text-muted: #aaaaaa;
+  --accent-pink: #FF71CE;
+  --accent-yellow: #FFCE5C;
+  --accent-teal: #86CCCA;
+  --accent-blue-purple: #6A7BB4;
+  --accent-red: #FF5757;
+}
+
+[data-theme="memphis"] body {
+  background: var(--bg-primary);
+  font-family: "Futura", "Century Gothic", sans-serif;
+  background-image:
+    radial-gradient(circle at 10% 20%, var(--accent-pink) 5px, transparent 5px),
+    radial-gradient(circle at 90% 80%, var(--accent-teal) 8px, transparent 8px),
+    radial-gradient(circle at 50% 10%, var(--accent-yellow) 6px, transparent 6px),
+    radial-gradient(circle at 80% 40%, var(--accent-blue-purple) 4px, transparent 4px);
+}
+
+[data-theme="memphis"] h1 {
+  color: var(--text-primary);
+  font-weight: 900;
+  font-size: 2.5em;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+[data-theme="memphis"] .container {
+  border-radius: 0;
+  background: var(--bg-secondary);
+  border: 4px solid var(--text-primary);
+  box-shadow: 12px 12px 0 var(--accent-pink);
+  position: relative;
+}
+
+[data-theme="memphis"] .container::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 40px;
+  height: 40px;
+  background: var(--accent-yellow);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+[data-theme="memphis"] .container::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 20px;
+  width: 30px;
+  height: 30px;
+  background: var(--accent-teal);
+  border-radius: 50%;
+}
+
+[data-theme="memphis"] .title-area {
+  border-radius: 0;
+  background: var(--accent-yellow);
+  border: 3px solid var(--text-primary);
+  box-shadow: 6px 6px 0 var(--accent-blue-purple);
+  transform: rotate(-1deg);
+}
+
+[data-theme="memphis"] .title-area h1 {
+  color: var(--text-primary);
+}
+
+[data-theme="memphis"] .card {
+  border-radius: 0;
+  background: var(--accent-teal);
+  border: 3px solid var(--text-primary);
+  box-shadow: 6px 6px 0 var(--accent-pink);
+  transform: rotate(0.5deg);
+}
+
+[data-theme="memphis"] .card p {
+  color: var(--text-primary);
+}
+
+[data-theme="memphis"] .logo-link {
+  border-radius: 0;
+  background: var(--accent-pink);
+  border: 3px solid var(--text-primary);
+  padding: 0.5rem;
+  box-shadow: 4px 4px 0 var(--text-primary);
+  transition: all 0.2s ease;
+  transform: rotate(3deg);
+}
+
+[data-theme="memphis"] .logo-link:nth-child(2) {
+  background: var(--accent-blue-purple);
+  transform: rotate(-3deg);
+}
+
+[data-theme="memphis"] .logo-link:hover {
+  transform: rotate(0deg) scale(1.1);
+  box-shadow: 8px 8px 0 var(--text-primary);
+}
+
+[data-theme="memphis"] .logo {
+  filter: brightness(0) invert(1);
+}
+
+[data-theme="memphis"] .logo:hover {
+  filter: brightness(0) invert(1) drop-shadow(2px 2px 0 var(--accent-yellow));
+}
+
+[data-theme="memphis"] button {
+  border-radius: 0;
+  border: 3px solid var(--text-primary);
+  background: var(--accent-red);
+  color: #ffffff;
+  font-family: "Futura", sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  box-shadow: 5px 5px 0 var(--text-primary);
+  transition: all 0.15s ease;
+}
+
+[data-theme="memphis"] button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--text-primary);
+  background: var(--accent-yellow);
+  color: var(--text-primary);
+}
+
+[data-theme="memphis"] button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 3px 3px 0 var(--text-primary);
+}
+
+[data-theme="memphis"] a {
+  color: var(--accent-blue-purple);
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-underline-offset: 3px;
+}
+
+[data-theme="memphis"] a:hover {
+  color: var(--accent-pink);
+}
+
+[data-theme="memphis"] .read-the-docs {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}

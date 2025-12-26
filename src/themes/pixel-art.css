@@ -1,0 +1,151 @@
+/* Theme: Pixel Art */
+/* Retro, 8-bit, 16-bit, gaming, blocky, nostalgic, pixelated, arcade */
+
+[data-theme="pixel-art"][data-mode="light"] {
+  --bg-primary: #c4cfa1;
+  --bg-secondary: #9bbc0f;
+  --text-primary: #0f380f;
+  --text-muted: #306230;
+  --accent-red: #e40303;
+  --accent-blue: #4264d8;
+  --accent-yellow: #fcfc54;
+  --accent-green: #2cdc2c;
+  --pixel-shadow: #0f380f;
+}
+
+[data-theme="pixel-art"][data-mode="dark"] {
+  --bg-primary: #0f380f;
+  --bg-secondary: #306230;
+  --text-primary: #9bbc0f;
+  --text-muted: #8bac0f;
+  --accent-red: #e40303;
+  --accent-blue: #5c94fc;
+  --accent-yellow: #fcfc54;
+  --accent-green: #2cdc2c;
+  --pixel-shadow: #000000;
+}
+
+[data-theme="pixel-art"] body {
+  background: var(--bg-primary);
+  font-family: "Press Start 2P", "Courier New", monospace;
+  image-rendering: pixelated;
+}
+
+[data-theme="pixel-art"] h1 {
+  color: var(--text-primary);
+  font-size: 1.5em;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-shadow:
+    4px 4px 0 var(--pixel-shadow);
+}
+
+[data-theme="pixel-art"] .container {
+  border-radius: 0;
+  background: var(--bg-secondary);
+  border: 4px solid var(--text-primary);
+  box-shadow:
+    8px 8px 0 var(--pixel-shadow);
+}
+
+[data-theme="pixel-art"] .title-area {
+  border-radius: 0;
+  background: var(--accent-blue);
+  border: 4px solid var(--text-primary);
+  box-shadow:
+    inset -4px -4px 0 rgba(0, 0, 0, 0.3),
+    inset 4px 4px 0 rgba(255, 255, 255, 0.3);
+}
+
+[data-theme="pixel-art"] .title-area h1 {
+  color: var(--accent-yellow);
+  text-shadow: 2px 2px 0 var(--pixel-shadow);
+}
+
+[data-theme="pixel-art"] .card {
+  border-radius: 0;
+  background: var(--bg-primary);
+  border: 4px solid var(--text-primary);
+  box-shadow: 4px 4px 0 var(--pixel-shadow);
+}
+
+[data-theme="pixel-art"] .logo-link {
+  border-radius: 0;
+  background: var(--accent-yellow);
+  border: 4px solid var(--text-primary);
+  padding: 0.5rem;
+  transition: none;
+  box-shadow: 4px 4px 0 var(--pixel-shadow);
+}
+
+[data-theme="pixel-art"] .logo-link:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--pixel-shadow);
+}
+
+[data-theme="pixel-art"] .logo-link:nth-child(2) {
+  background: var(--accent-green);
+}
+
+[data-theme="pixel-art"] .logo {
+  filter: contrast(1.2) saturate(1.3);
+  image-rendering: pixelated;
+}
+
+[data-theme="pixel-art"] .logo:hover {
+  animation: pixel-bounce 0.3s steps(4) infinite;
+}
+
+@keyframes pixel-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+[data-theme="pixel-art"] button {
+  border-radius: 0;
+  border: 4px solid var(--text-primary);
+  background: var(--accent-red);
+  color: #ffffff;
+  font-family: "Press Start 2P", monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  padding: 1em 1.5em;
+  box-shadow:
+    4px 4px 0 var(--pixel-shadow),
+    inset -4px -4px 0 rgba(0, 0, 0, 0.3),
+    inset 4px 4px 0 rgba(255, 255, 255, 0.3);
+  transition: none;
+}
+
+[data-theme="pixel-art"] button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow:
+    6px 6px 0 var(--pixel-shadow),
+    inset -4px -4px 0 rgba(0, 0, 0, 0.3),
+    inset 4px 4px 0 rgba(255, 255, 255, 0.3);
+}
+
+[data-theme="pixel-art"] button:active {
+  transform: translate(2px, 2px);
+  box-shadow:
+    2px 2px 0 var(--pixel-shadow),
+    inset 4px 4px 0 rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="pixel-art"] a {
+  color: var(--accent-blue);
+  text-decoration: none;
+  font-size: 0.7em;
+}
+
+[data-theme="pixel-art"] a:hover {
+  color: var(--accent-yellow);
+  text-decoration: underline;
+  text-decoration-style: wavy;
+}
+
+[data-theme="pixel-art"] .read-the-docs {
+  color: var(--text-muted);
+  font-size: 0.5rem;
+  text-transform: uppercase;
+}

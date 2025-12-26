@@ -1,0 +1,96 @@
+/* Theme: OLED Dark */
+/* True black, power efficient, neon accents, eye-friendly, deep contrast */
+
+[data-theme="oled-dark"] {
+  --bg-primary: #000000;
+  --bg-secondary: #121212;
+  --text-primary: #ffffff;
+  --text-muted: #888888;
+  --accent-green: #39FF14;
+  --accent-blue: #0080FF;
+  --accent-gold: #FFD700;
+  --accent-purple: #BF00FF;
+}
+
+[data-theme="oled-dark"] body {
+  background: var(--bg-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+[data-theme="oled-dark"] h1 {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-shadow: 0 0 20px var(--accent-blue);
+}
+
+[data-theme="oled-dark"] .container {
+  border-radius: 16px;
+  background: var(--bg-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 40px rgba(0, 128, 255, 0.1);
+}
+
+[data-theme="oled-dark"] .title-area {
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(57, 255, 20, 0.1), rgba(0, 128, 255, 0.1));
+  border: 1px solid rgba(57, 255, 20, 0.3);
+}
+
+[data-theme="oled-dark"] .card {
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="oled-dark"] .logo-link {
+  border-radius: 12px;
+  background: var(--bg-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="oled-dark"] .logo-link:hover {
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 20px var(--accent-blue);
+}
+
+[data-theme="oled-dark"] .logo {
+  filter: brightness(1.2);
+}
+
+[data-theme="oled-dark"] .logo:hover {
+  filter: brightness(1.5) drop-shadow(0 0 10px var(--accent-green));
+}
+
+[data-theme="oled-dark"] button {
+  border-radius: 8px;
+  border: 1px solid var(--accent-blue);
+  background: transparent;
+  color: var(--accent-blue);
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+[data-theme="oled-dark"] button:hover {
+  background: var(--accent-blue);
+  color: var(--bg-primary);
+  box-shadow: 0 0 20px var(--accent-blue);
+}
+
+[data-theme="oled-dark"] button:active {
+  background: var(--accent-green);
+  border-color: var(--accent-green);
+  color: var(--bg-primary);
+}
+
+[data-theme="oled-dark"] a {
+  color: var(--accent-green);
+}
+
+[data-theme="oled-dark"] a:hover {
+  color: var(--accent-gold);
+  text-shadow: 0 0 10px var(--accent-gold);
+}
+
+[data-theme="oled-dark"] .read-the-docs {
+  color: var(--text-muted);
+}

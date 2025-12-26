@@ -1,0 +1,152 @@
+/* Theme: Liquid Glass */
+/* Flowing glass, morphing, smooth transitions, fluid effects, translucent, iridescent, chromatic aberration */
+
+[data-theme="liquid-glass"][data-mode="light"] {
+  --bg-primary: #f0f4f8;
+  --bg-secondary: rgba(255, 255, 255, 0.6);
+  --glass-bg: rgba(255, 255, 255, 0.3);
+  --text-primary: #1a202c;
+  --text-muted: #718096;
+  --accent-pink: #FF1493;
+  --accent-cyan: #00FFFF;
+  --accent-purple: #8B00FF;
+  --iridescent: linear-gradient(135deg, #FF1493, #8B00FF, #00FFFF, #FF1493);
+}
+
+[data-theme="liquid-glass"][data-mode="dark"] {
+  --bg-primary: #0f0f23;
+  --bg-secondary: rgba(30, 30, 60, 0.8);
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --text-primary: #f7fafc;
+  --text-muted: #a0aec0;
+  --accent-pink: #FF1493;
+  --accent-cyan: #00FFFF;
+  --accent-purple: #8B00FF;
+  --iridescent: linear-gradient(135deg, #FF1493, #8B00FF, #00FFFF, #FF1493);
+}
+
+[data-theme="liquid-glass"] body {
+  background: var(--bg-primary);
+  font-family: "Inter", -apple-system, sans-serif;
+}
+
+[data-theme="liquid-glass"] h1 {
+  background: var(--iridescent);
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: iridescent-flow 8s ease infinite;
+  font-weight: 700;
+}
+
+@keyframes iridescent-flow {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+[data-theme="liquid-glass"] .container {
+  border-radius: 32px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(30px) saturate(150%);
+  -webkit-backdrop-filter: blur(30px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme="liquid-glass"] .container::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: var(--iridescent);
+  opacity: 0.1;
+  animation: liquid-rotate 20s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes liquid-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+[data-theme="liquid-glass"] .title-area {
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+[data-theme="liquid-glass"] .card {
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+[data-theme="liquid-glass"] .logo-link {
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="liquid-glass"] .logo-link:hover {
+  transform: scale(1.08) rotate(2deg);
+  box-shadow:
+    0 0 30px var(--accent-pink),
+    0 0 60px var(--accent-cyan);
+  border-color: var(--accent-pink);
+}
+
+[data-theme="liquid-glass"] .logo {
+  transition: all 0.4s ease;
+}
+
+[data-theme="liquid-glass"] .logo:hover {
+  filter: drop-shadow(0 0 15px var(--accent-cyan)) hue-rotate(30deg);
+}
+
+[data-theme="liquid-glass"] button {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: var(--iridescent);
+  background-size: 200% 200%;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 20px rgba(139, 0, 255, 0.3);
+  animation: iridescent-flow 4s ease infinite;
+  transition: all 0.3s ease;
+}
+
+[data-theme="liquid-glass"] button:hover {
+  transform: scale(1.05);
+  box-shadow:
+    0 8px 30px rgba(255, 20, 147, 0.4),
+    0 0 40px rgba(0, 255, 255, 0.2);
+}
+
+[data-theme="liquid-glass"] button:active {
+  transform: scale(0.98);
+}
+
+[data-theme="liquid-glass"] a {
+  color: var(--accent-cyan);
+  text-shadow: 0 0 10px var(--accent-cyan);
+}
+
+[data-theme="liquid-glass"] a:hover {
+  color: var(--accent-pink);
+  text-shadow: 0 0 15px var(--accent-pink);
+}
+
+[data-theme="liquid-glass"] .read-the-docs {
+  color: var(--text-muted);
+}

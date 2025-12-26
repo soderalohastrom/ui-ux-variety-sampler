@@ -1,0 +1,153 @@
+/* Theme: Parallax Storytelling */
+/* Scroll-driven, narrative, layered scrolling, immersive, progressive disclosure, cinematic, scroll-triggered */
+
+[data-theme="parallax"][data-mode="light"] {
+  --bg-primary: #f8f9fa;
+  --bg-secondary: #ffffff;
+  --text-primary: #212529;
+  --text-muted: #6c757d;
+  --accent: #6f42c1;
+  --accent-secondary: #0d6efd;
+  --layer-1: rgba(111, 66, 193, 0.05);
+  --layer-2: rgba(13, 110, 253, 0.05);
+}
+
+[data-theme="parallax"][data-mode="dark"] {
+  --bg-primary: #0d0d0d;
+  --bg-secondary: #1a1a1a;
+  --text-primary: #f8f9fa;
+  --text-muted: #adb5bd;
+  --accent: #9f7aea;
+  --accent-secondary: #63b3ed;
+  --layer-1: rgba(159, 122, 234, 0.1);
+  --layer-2: rgba(99, 179, 237, 0.1);
+}
+
+[data-theme="parallax"] body {
+  background: var(--bg-primary);
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, var(--layer-1) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 100%, var(--layer-2) 0%, transparent 50%);
+  background-attachment: fixed;
+}
+
+[data-theme="parallax"] h1 {
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 2.2em;
+  letter-spacing: -0.02em;
+}
+
+[data-theme="parallax"] .container {
+  border-radius: 24px;
+  background: var(--bg-secondary);
+  border: 1px solid rgba(111, 66, 193, 0.15);
+  box-shadow:
+    0 4px 20px rgba(0, 0, 0, 0.05),
+    0 20px 60px rgba(111, 66, 193, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Parallax layer effect */
+[data-theme="parallax"] .container::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, var(--layer-1), transparent 50%);
+  opacity: 0.5;
+  transform: translateZ(-1px) scale(1.5);
+  pointer-events: none;
+}
+
+[data-theme="parallax"] .title-area {
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+  border: none;
+  transform: translateZ(10px);
+  box-shadow: 0 8px 30px rgba(111, 66, 193, 0.3);
+}
+
+[data-theme="parallax"] .title-area h1 {
+  color: #ffffff;
+}
+
+[data-theme="parallax"] .card {
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(111, 66, 193, 0.1);
+  transform: translateZ(5px);
+}
+
+[data-theme="parallax"][data-mode="dark"] .card {
+  background: rgba(26, 26, 26, 0.8);
+}
+
+[data-theme="parallax"] .logo-link {
+  border-radius: 16px;
+  background: var(--bg-secondary);
+  border: 1px solid rgba(111, 66, 193, 0.2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateZ(0);
+}
+
+[data-theme="parallax"] .logo-link:hover {
+  transform: translateY(-8px) translateZ(20px);
+  box-shadow:
+    0 15px 40px rgba(111, 66, 193, 0.2),
+    0 0 0 2px var(--accent);
+}
+
+[data-theme="parallax"] .logo {
+  transition: all 0.4s ease;
+}
+
+[data-theme="parallax"] .logo:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+[data-theme="parallax"] button {
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.85em 1.7em;
+  box-shadow: 0 4px 20px rgba(111, 66, 193, 0.25);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateZ(0);
+}
+
+[data-theme="parallax"] button:hover {
+  transform: translateY(-4px) translateZ(10px);
+  box-shadow:
+    0 12px 35px rgba(111, 66, 193, 0.35),
+    0 4px 15px rgba(111, 66, 193, 0.2);
+}
+
+[data-theme="parallax"] button:active {
+  transform: translateY(0) translateZ(0);
+}
+
+[data-theme="parallax"] a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+[data-theme="parallax"] a:hover {
+  color: var(--accent-secondary);
+}
+
+[data-theme="parallax"] .read-the-docs {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
