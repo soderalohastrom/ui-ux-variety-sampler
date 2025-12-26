@@ -1,0 +1,113 @@
+/* Theme: Neubrutalism */
+/* Bold borders, black outlines, primary colors, thick shadows, no gradients, flat colors */
+
+[data-theme="neubrutalism"] {
+  --bg-primary: #fffef0;
+  --bg-secondary: #ffffff;
+  --text-primary: #000000;
+  --text-muted: #333333;
+  --accent-yellow: #ffeb3b;
+  --accent-red: #ff5252;
+  --accent-blue: #2196f3;
+  --accent-purple: #cba6f7;
+  --accent-mint: #76e0c2;
+  --border-color: #000000;
+  --shadow-offset: 4px;
+}
+
+[data-theme="neubrutalism"] body {
+  background: var(--bg-primary);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+[data-theme="neubrutalism"] h1 {
+  color: var(--text-primary);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+[data-theme="neubrutalism"] .container {
+  border-radius: 0;
+  background: var(--accent-yellow);
+  border: 3px solid var(--border-color);
+  box-shadow: 8px 8px 0 var(--border-color);
+}
+
+[data-theme="neubrutalism"] .title-area {
+  border-radius: 0;
+  background: var(--bg-secondary);
+  border: 3px solid var(--border-color);
+  box-shadow: 4px 4px 0 var(--border-color);
+}
+
+[data-theme="neubrutalism"] .card {
+  border-radius: 0;
+  background: var(--accent-mint);
+  border: 3px solid var(--border-color);
+  box-shadow: 6px 6px 0 var(--border-color);
+}
+
+[data-theme="neubrutalism"] .logo-link {
+  border-radius: 0;
+  background: var(--bg-secondary);
+  border: 3px solid var(--border-color);
+  box-shadow: 4px 4px 0 var(--border-color);
+  padding: 0.5rem;
+  transition: all 0.1s ease;
+}
+
+[data-theme="neubrutalism"] .logo-link:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--border-color);
+}
+
+[data-theme="neubrutalism"] .logo-link:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--border-color);
+}
+
+[data-theme="neubrutalism"] .logo {
+  filter: none;
+}
+
+[data-theme="neubrutalism"] .logo:hover {
+  filter: none;
+  transform: scale(1.1);
+}
+
+[data-theme="neubrutalism"] button {
+  border-radius: 0;
+  border: 3px solid var(--border-color);
+  background: var(--accent-red);
+  color: var(--text-primary);
+  font-weight: 800;
+  box-shadow: 4px 4px 0 var(--border-color);
+  transition: all 0.1s ease;
+}
+
+[data-theme="neubrutalism"] button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--border-color);
+}
+
+[data-theme="neubrutalism"] button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--border-color);
+}
+
+[data-theme="neubrutalism"] a {
+  color: var(--accent-blue);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+[data-theme="neubrutalism"] a:hover {
+  background: var(--accent-blue);
+  color: var(--bg-secondary);
+}
+
+[data-theme="neubrutalism"] .read-the-docs {
+  color: var(--text-muted);
+  font-weight: 600;
+}

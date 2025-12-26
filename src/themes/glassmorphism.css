@@ -1,0 +1,128 @@
+/* Theme: Glassmorphism */
+/* Frosted glass, transparent, blurred background, layered, vibrant */
+
+[data-theme="glassmorphism"][data-mode="dark"] {
+  --bg-primary: #0f1117;
+  --bg-secondary: rgba(26, 29, 41, 0.6);
+  --bg-card: rgba(15, 17, 23, 0.5);
+  --text-primary: #e4e7eb;
+  --text-muted: #94a3b8;
+  --accent: #7c8aff;
+  --accent-light: #a5b4ff;
+  --border-color: rgba(124, 138, 255, 0.1);
+  --border-hover: rgba(124, 138, 255, 0.3);
+}
+
+[data-theme="glassmorphism"][data-mode="light"] {
+  --bg-primary: #f8fafc;
+  --bg-secondary: rgba(255, 255, 255, 0.7);
+  --bg-card: rgba(255, 255, 255, 0.6);
+  --text-primary: #1e293b;
+  --text-muted: #64748b;
+  --accent: #4f46e5;
+  --accent-light: #6366f1;
+  --border-color: rgba(99, 102, 241, 0.2);
+  --border-hover: rgba(99, 102, 241, 0.4);
+}
+
+[data-theme="glassmorphism"][data-mode="dark"] body {
+  background: radial-gradient(ellipse at top, #1a1d29, #0f1117);
+}
+
+[data-theme="glassmorphism"][data-mode="light"] body {
+  background: radial-gradient(ellipse at top, #f1f5f9, #f8fafc);
+}
+
+[data-theme="glassmorphism"] h1 {
+  background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-light) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+[data-theme="glassmorphism"] .container {
+  border-radius: 20px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+}
+
+[data-theme="glassmorphism"] .title-area {
+  background: rgba(15, 17, 23, 0.4);
+  border: 1px solid rgba(124, 138, 255, 0.15);
+  border-radius: 16px;
+  box-shadow:
+    0 4px 16px rgba(0, 0, 0, 0.3),
+    0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+}
+
+[data-theme="glassmorphism"] .card {
+  border-radius: 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.3),
+    0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+}
+
+[data-theme="glassmorphism"] .logo-link {
+  padding: 0.75rem;
+  border-radius: 14px;
+  background: rgba(15, 17, 23, 0.4);
+  border: 1px solid var(--border-color);
+  box-shadow:
+    0 2px 12px rgba(0, 0, 0, 0.3),
+    0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+}
+
+[data-theme="glassmorphism"] .logo-link:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-hover);
+  box-shadow:
+    0 4px 20px rgba(124, 138, 255, 0.15),
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+}
+
+[data-theme="glassmorphism"] .logo:hover {
+  filter: drop-shadow(0 0 2em var(--accent));
+}
+
+[data-theme="glassmorphism"] .logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafb);
+}
+
+[data-theme="glassmorphism"] button {
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: linear-gradient(135deg, rgba(124, 138, 255, 0.1) 0%, rgba(165, 180, 255, 0.05) 100%);
+  color: var(--text-primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+}
+
+[data-theme="glassmorphism"] button:hover {
+  background: linear-gradient(135deg, rgba(124, 138, 255, 0.15) 0%, rgba(165, 180, 255, 0.08) 100%);
+  border-color: var(--border-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(124, 138, 255, 0.2), 0 0 0 1px rgba(255, 255, 255, 0.05) inset;
+}
+
+[data-theme="glassmorphism"] button:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.02) inset;
+}
+
+[data-theme="glassmorphism"] a {
+  color: var(--accent);
+}
+
+[data-theme="glassmorphism"] a:hover {
+  color: var(--accent-light);
+}
+
+[data-theme="glassmorphism"] .read-the-docs {
+  color: var(--text-muted);
+}

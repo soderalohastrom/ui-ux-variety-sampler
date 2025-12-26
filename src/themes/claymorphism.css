@@ -1,0 +1,123 @@
+/* Theme: Claymorphism */
+/* Soft 3D, chunky, playful, toy-like, bubbly, thick borders, double shadows, rounded */
+
+[data-theme="claymorphism"] {
+  --bg-primary: #f5e6d3;
+  --bg-secondary: #ffffff;
+  --text-primary: #4a4a4a;
+  --text-muted: #7a7a7a;
+  --accent-peach: #fdbcb4;
+  --accent-blue: #add8e6;
+  --accent-mint: #98ff98;
+  --accent-lilac: #e6e6fa;
+  --shadow-color: rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="claymorphism"] body {
+  background: linear-gradient(135deg, #f5e6d3 0%, #ffecd2 100%);
+  font-family: 'Nunito', 'Comic Sans MS', cursive, sans-serif;
+}
+
+[data-theme="claymorphism"] h1 {
+  color: var(--text-primary);
+  font-weight: 800;
+  text-shadow: 2px 2px 0 rgba(255, 255, 255, 0.8);
+}
+
+[data-theme="claymorphism"] .container {
+  border-radius: 32px;
+  background: linear-gradient(145deg, #ffffff, #f0e0cc);
+  border: 4px solid var(--bg-secondary);
+  box-shadow:
+    12px 12px 24px var(--shadow-color),
+    -8px -8px 20px rgba(255, 255, 255, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.9),
+    inset -2px -2px 4px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="claymorphism"] .title-area {
+  border-radius: 24px;
+  background: linear-gradient(145deg, var(--accent-peach), #ffccc4);
+  border: 3px solid #ffffff;
+  box-shadow:
+    8px 8px 16px var(--shadow-color),
+    -4px -4px 12px rgba(255, 255, 255, 0.8),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.6);
+}
+
+[data-theme="claymorphism"] .card {
+  border-radius: 24px;
+  background: linear-gradient(145deg, var(--accent-blue), #c8e8f8);
+  border: 3px solid #ffffff;
+  box-shadow:
+    8px 8px 16px var(--shadow-color),
+    -4px -4px 12px rgba(255, 255, 255, 0.8),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.5);
+}
+
+[data-theme="claymorphism"] .logo-link {
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--accent-lilac), #f6f6ff);
+  border: 3px solid #ffffff;
+  padding: 0.75rem;
+  box-shadow:
+    6px 6px 12px var(--shadow-color),
+    -3px -3px 8px rgba(255, 255, 255, 0.9);
+}
+
+[data-theme="claymorphism"] .logo-link:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    10px 10px 20px var(--shadow-color),
+    -5px -5px 15px rgba(255, 255, 255, 0.9);
+}
+
+[data-theme="claymorphism"] .logo {
+  filter: saturate(0.8);
+}
+
+[data-theme="claymorphism"] .logo:hover {
+  filter: saturate(1.2);
+  transform: scale(1.1);
+}
+
+[data-theme="claymorphism"] button {
+  border-radius: 16px;
+  border: 3px solid #ffffff;
+  background: linear-gradient(145deg, var(--accent-mint), #a8ff9f);
+  color: var(--text-primary);
+  font-weight: 700;
+  box-shadow:
+    6px 6px 12px var(--shadow-color),
+    -3px -3px 8px rgba(255, 255, 255, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.5);
+}
+
+[data-theme="claymorphism"] button:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    8px 8px 16px var(--shadow-color),
+    -4px -4px 12px rgba(255, 255, 255, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.5);
+}
+
+[data-theme="claymorphism"] button:active {
+  transform: translateY(2px);
+  box-shadow:
+    4px 4px 8px var(--shadow-color),
+    -2px -2px 6px rgba(255, 255, 255, 0.9),
+    inset 3px 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="claymorphism"] a {
+  color: #e07060;
+  font-weight: 600;
+}
+
+[data-theme="claymorphism"] a:hover {
+  color: #ff8070;
+}
+
+[data-theme="claymorphism"] .read-the-docs {
+  color: var(--text-muted);
+}
